@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Allow read and write access to inquiries collection
+    match /inquiries/{document} {
+      // Allow anyone to create new inquiries (for the contact form)
+      allow create: if true;
+      
+      // Only allow authenticated users to read/update/delete
+      // (You can modify this based on your admin authentication setup)
+      allow read, update, delete: if request.auth != null;
+    }
+    
+    // Deny all other access
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
