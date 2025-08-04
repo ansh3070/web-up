@@ -503,7 +503,7 @@ export default function HomePage() {
                   </div>
                   <div>
                     <h3 className="font-semibold text-slate-800 mb-1">Visit Us</h3>
-                    <p className="text-slate-600">San Francisco, CA</p>
+                    <p className="text-slate-600">~~~</p>
                   </div>
                 </motion.div>
               </motion.div>
@@ -561,7 +561,7 @@ export default function HomePage() {
               </motion.div>
 
               <div className="text-center">
-                <p className="text-slate-400 mb-2">© 2024 EvoDevs. Evolving businesses through technology.</p>
+                <p className="text-slate-400 mb-2">© 2025 EvoDevs. Evolving businesses through technology.</p>
                 <p className="text-slate-500 text-sm">Crafted with ❤️ for ambitious businesses</p>
               </div>
             </div>
